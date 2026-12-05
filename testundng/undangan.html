@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Wedding Of</title>
+
+<!-- Open Graph Meta Tags (Ganti URL absolut setelah upload ke hosting agar muncul preview di WhatsApp) -->
+<meta property="og:title" content="The Wedding of Ucok & Butet">
+<meta property="og:description" content="Minggu, 18 April 2027 • Gedung Serbaguna Ungaran">
+<meta property="og:image" content="foto/iann.jpg">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Shippori+Mincho+B1:wght@400;600&family=Poppins:wght@300;400;500&display=swap">
+<style>
+:root{--bg:#F4F9FE;--card:#FFFFFF;--ink:#16324A;--soft:#5E7A91;--green:#3C84BD;--line:#D9E8F4;--gold:#4A93C9;--tint:#E8F3FB;--cloud:#BFE0F7;
+--script:"Pinyon Script","Brush Script MT",cursive;--serif:"Shippori Mincho B1",Georgia,serif;--sans:"Poppins","Helvetica Neue",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1F30;--card:#14304A;--ink:#E8F3FC;--soft:#A6BDD0;--green:#3F86BE;--line:#234660;--gold:#8CC4EE;--tint:#102B42;--cloud:#1D4A6E;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0D1F30;--card:#14304A;--ink:#E8F3FC;--soft:#A6BDD0;--green:#3F86BE;--line:#234660;--gold:#8CC4EE;--tint:#102B42;--cloud:#1D4A6E;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.75}
+body.lock{overflow:hidden;height:100%}
+h1,h2,h3,h4{margin:0;font-weight:400;line-height:1.15}
+p{margin:0 0 1em}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* slot foto */
+.ph{position:relative;background:linear-gradient(160deg,#9CCBEE,#4F8DC2);background-size:cover;background-position:center;overflow:hidden}
+.ph .hint{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#ffffffaa;font-size:.8rem;text-align:center;padding:1rem}
+.ph.has .hint{display:none}
+
+/* cover */
+#cover{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;color:#fff;padding:0 1.5rem calc(3.5rem + env(safe-area-inset-bottom,0px));transition:transform 1.5s cubic-bezier(.2,.7,.2,1),opacity 1.3s ease .1s,filter 1.4s;overflow:hidden}
+#cover.out{transform:scale(1.2);opacity:0;filter:blur(10px);pointer-events:none}
+#cover .ph{position:absolute;inset:0;z-index:0;animation:kb 20s ease-in-out infinite alternate}
+#cover .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(8,14,22,.25),rgba(8,14,22,.8) 78%)}
+.cv{position:relative;z-index:2}
+.cv .tw{font-size:1.15rem;font-weight:400}
+.cv h1{font-family:var(--script);font-size:clamp(3.6rem,18vw,5.2rem);margin:.1rem 0 .3rem;text-shadow:0 2px 16px #0008}
+.cv .tgl{font-size:1.1rem;margin-bottom:2rem}
+.cv .kpd{font-size:.95rem}
+.cv .tamu-box{display:block;margin:.4rem auto 1.4rem;padding-bottom:.25rem;border-bottom:1px dashed #fff7;color:#fff;text-align:center;font-family:var(--serif);font-size:1.5rem;font-weight:600;width:min(22rem,86vw);word-break:break-word}
+.btn{background:var(--green);color:#fff;border:1px solid #fff;border-radius:10px;padding:.7rem 1.4rem;cursor:pointer;display:inline-flex;gap:.6rem;align-items:center;text-decoration:none;font-size:1rem;transition:transform .2s,filter .2s}
+.btn:hover{filter:brightness(1.15)}
+.btn:active{transform:scale(.96)}
+.btn.o{background:none;color:var(--ink);border-color:var(--green)}
+.btn svg{width:1.3rem;height:1.3rem;fill:currentColor}
+
+/* isi */
+main{max-width:34rem;margin:0 auto}
+main,footer{position:relative;z-index:1}
+section{padding:3.5rem 1.4rem;text-align:center}
+section:nth-of-type(even){background:linear-gradient(180deg,transparent,var(--tint) 22%,var(--tint) 78%,transparent)}
+h2{font-family:var(--script);font-size:2.8rem;color:var(--gold);margin-bottom:1rem}
+h2::after{content:"";display:block;width:120px;height:12px;margin:.7rem auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='12'%3E%3Cpath d='M0 6H48M72 6H120' stroke='%234A93C9'/%3E%3Cpath d='M60 1l5 5-5 5-5-5z' fill='%234A93C9'/%3E%3C/svg%3E") center/contain no-repeat}
+footer h2::after{display:none}
+h2[id]{scroll-margin-top:1.2rem}
+.sub{font-family:var(--serif);color:var(--soft);font-size:.95rem}
+.ar{font-size:1.7rem;line-height:2.1;direction:rtl;font-family:"Amiri","Traditional Arabic",serif;margin-bottom:1rem}
+.tr{font-family:var(--serif);font-size:1.02rem}
+.prof{margin:2rem 0}
+.arch{width:min(70%,16rem);aspect-ratio:3/4;margin:0 auto 1.2rem;border-radius:999px 999px 16px 16px;border:3px solid var(--card);box-shadow:0 0 0 1px var(--line)}
+.prof h3{font-family:var(--script);font-size:2.8rem}
+.prof h4{font-family:var(--serif);font-size:1.25rem;margin:.3rem 0}
+.prof p{color:var(--soft);font-size:.92rem}
+.and{font-family:var(--script);font-size:3rem;color:var(--gold)}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:1.2rem}
+.cd div{background:var(--green);color:#fff;border-radius:10px;padding:.8rem .2rem}
+.cd b{display:block;font-family:var(--serif);font-size:1.9rem;font-weight:600;line-height:1}
+.cd span{font-size:.75rem;opacity:.85}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem 1.2rem;margin-top:1.1rem}
+.ev h3{font-family:var(--script);font-size:2.4rem;color:var(--gold)}
+.ev .d{font-family:var(--serif);font-size:1.15rem;font-weight:600}
+.ev p{margin:.2rem 0;font-size:.93rem;color:var(--soft)}
+.ev .btn{margin-top:1rem;padding:.5rem 1.2rem;font-size:.9rem}
+.story .ph{aspect-ratio:4/3;border-radius:14px;margin:2rem 0 1rem}
+.story h3{font-family:var(--serif);font-size:1.4rem;font-weight:600;margin-bottom:.4rem}
+.story p{color:var(--soft);font-size:.93rem;text-align:left}
+.rsvp{display:grid;gap:.8rem;text-align:left}
+.rsvp label{font-size:.85rem;display:grid;gap:.25rem;color:var(--soft)}
+.rsvp input,.rsvp select,.rsvp textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem}
+.err{color:#C0443A;font-size:.85rem;min-height:1.2em;margin:0}
+#ucapan{display:grid;gap:.8rem;margin-top:2rem;text-align:left}
+.w{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.w b{font-family:var(--serif);font-weight:600}
+.w small{color:var(--gold);margin-left:.4rem}
+.w p{margin:.2rem 0 0;font-size:.92rem}
+footer{text-align:center;padding:3rem 1.4rem calc(6.5rem + env(safe-area-inset-bottom,0px));background:var(--green);color:#fff}
+footer h2{color:#fff;margin:.4rem 0}
+
+@keyframes kb{to{transform:scale(1.12)}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(360deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translate(50px,-40px) scale(1.15)}}
+@keyframes pop{40%{transform:scale(1.25)}}
+
+.cv>*{opacity:0;animation:up .9s ease forwards}
+.cv>:nth-child(1){animation-delay:.1s}.cv>:nth-child(2){animation-delay:.3s}.cv>:nth-child(3){animation-delay:.5s}.cv>:nth-child(4){animation-delay:.7s}.cv>:nth-child(5){animation-delay:.8s}.cv>:nth-child(6){animation-delay:.95s}
+.pt{position:absolute;top:-20px;z-index:1;border-radius:70% 0 70% 0;background:#fff;pointer-events:none;animation:fall linear infinite}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+.gal{position:relative;display:flex;gap:.9rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.8rem 11% 1.4rem;margin:0 -1.4rem;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gi{flex:0 0 78%;aspect-ratio:3/4;border-radius:18px;scroll-snap-align:center;box-shadow:0 14px 30px #0003;transform:scale(.9);opacity:.75;transition:transform .45s,opacity .45s}
+.gi.on{transform:none;opacity:1}
+.gnav{display:flex;justify-content:center;gap:1rem}
+.gnav button{width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--green);background:none;font-size:1.4rem;line-height:1;cursor:pointer}
+.bank{background:linear-gradient(135deg,var(--green),#7DB9E6);color:#fff;border-radius:16px;padding:1.3rem 1.4rem;text-align:left;margin-top:1rem;position:relative;overflow:hidden;box-shadow:0 10px 24px #0003}
+.bank::after{content:"";position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:#ffffff14}
+.bank small{opacity:.8}
+.bank .no{font-family:var(--serif);font-size:1.55rem;letter-spacing:.08em;margin:.3rem 0}
+.bank .cp{margin-top:.9rem;padding:.4rem 1rem;font-size:.85rem;background:#ffffff26}
+.bank.g{background:linear-gradient(135deg,#5E7C93,#A9C1D2)}
+.nav{position:fixed;z-index:15;left:50%;transform:translateX(-50%);bottom:calc(.8rem + env(safe-area-inset-bottom,0px));display:flex;gap:.1rem;background:#1E4A6Ddd;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid #ffffff22;border-radius:999px;padding:.3rem;max-width:calc(100% - 1rem)}
+.nav button{background:none;border:0;color:#fff;font-size:.72rem;padding:.5rem .65rem;border-radius:999px;cursor:pointer}
+.nav button:hover{background:#ffffff22}
+.mus{position:fixed;z-index:15;right:.9rem;bottom:calc(4.6rem + env(safe-area-inset-bottom,0px));width:2.7rem;height:2.7rem;border-radius:50%;border:1px solid #ffffff44;background:#1E4A6Ddd;color:#fff;cursor:pointer;display:grid;place-items:center}
+.mus svg{width:1.2rem;height:1.2rem;fill:currentColor}
+.mus[aria-pressed=true]{animation:spin 6s linear infinite}
+.sky{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.sky i{position:absolute;border-radius:50%;filter:blur(60px);background:var(--cloud);opacity:.6;animation:drift 28s ease-in-out infinite alternate}
+.sky i:nth-child(1){width:340px;height:260px;left:-80px;top:8%}
+.sky i:nth-child(2){width:300px;height:240px;right:-90px;top:45%;animation-delay:-9s;animation-duration:34s}
+.sky i:nth-child(3){width:380px;height:280px;left:20%;bottom:-100px;animation-delay:-16s}
+#s.pop{animation:pop .45s ease}
+h2.rv{filter:blur(8px);letter-spacing:.12em;transition:opacity 1s,filter 1s,letter-spacing 1.3s}
+h2.rv.in{filter:none;letter-spacing:normal}
+.arch.rv{transform:scale(.82);transition:opacity 1.1s,transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.arch.rv.in{transform:none}
+.ev.rv:nth-of-type(odd){transform:translateX(-34px)}
+.ev.rv:nth-of-type(even){transform:translateX(34px)}
+.ev.rv.in{transform:none}
+.story .ph.rv{opacity:1;transform:none}
+.story .ph.rv::after{content:"";position:absolute;inset:0;z-index:2;background:var(--bg);transform-origin:top;transition:transform 1.3s cubic-bezier(.77,0,.18,1)}
+.story .ph.rv.in::after{transform:scaleY(0)}
+.bank.rv{transform:perspective(700px) rotateX(-20deg) translateY(24px);transform-origin:top}
+.bank.rv.in{transform:none}
+@media (prefers-reduced-motion:reduce){#cover{transition:none}#cover .ph,.mus[aria-pressed=true]{animation:none}.cv>*{animation:none;opacity:1}.rv{opacity:1;transform:none;transition:none}.gi{transition:none}.sky i,#s.pop{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="lock">
+
+<div id="cover">
+  <div class="ph" id="ph-cover"></div>
+  <div class="shade"></div>
+  <div class="cv">
+    <p class="tw">The Wedding Of</p>
+    <h1 id="cv-couple"></h1>
+    <p class="tgl" id="cv-date"></p>
+    <p class="kpd">Kepada Yth. Bpk/Ibu/Saudara/i</p>
+    <div id="tamu" class="tamu-box">Tamu Undangan</div>
+    <button class="btn" id="buka" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 2 8v13a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8L12 1Zm0 2.4L19.6 9 12 14 4.4 9 12 3.4ZM4 21V11l8 5.3 8-5.3v10H4Z"/></svg>
+      Buka Undangan
+    </button>
+  </div>
+</div>
+
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+<main>
+  <section>
+    <h2>QS. Ar-Rum: 21</h2>
+    <p class="ar" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+    <p class="tr">Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.</p>
+  </section>
+
+  <section>
+    <h2 id="mp">Bride &amp; Groom</h2>
+    <p class="sub">Assalamu’alaikum Warahmatullahi Wabarakatuh<br>Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan. Ya Allah, semoga ridho-Mu tercurah mengiringi pernikahan kami.</p>
+    <div class="prof">
+      <div class="ph arch" id="ph-groom"></div>
+      <h3 id="groom-nick"></h3>
+      <h4 id="groom-full"></h4>
+      <p id="groom-parents"></p>
+      <a class="btn o" id="groom-ig" href="#" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="and">&amp;</div>
+    <div class="prof">
+      <div class="ph arch" id="ph-bride"></div>
+      <h3 id="bride-nick"></h3>
+      <h4 id="bride-full"></h4>
+      <p id="bride-parents"></p>
+      <a class="btn o" id="bride-ig" href="#" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Save The Date</h2>
+    <p class="sub" id="std-date"></p>
+    <a class="btn o" id="btn-cal" href="#" target="_blank" rel="noopener">Simpan ke Kalender</a>
+    <div class="cd" aria-label="Hitung mundur">
+      <div><b id="d">00</b><span>Hari</span></div><div><b id="h">00</b><span>Jam</span></div>
+      <div><b id="m">00</b><span>Menit</span></div><div><b id="s">00</b><span>Detik</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 id="ac">Acara</h2>
+    <div id="events-container"></div>
+  </section>
+
+  <section class="story">
+    <h2>Love Story</h2>
+    <div id="stories-container"></div>
+  </section>
+
+  <section>
+    <h2 id="gal">Galeri</h2>
+    <p class="sub">Geser untuk melihat momen-momen kami.</p>
+    <div class="gal" id="gtrack"></div>
+    <div class="gnav"><button type="button" id="gp" aria-label="Foto sebelumnya">‹</button><button type="button" id="gn" aria-label="Foto berikutnya">›</button></div>
+  </section>
+
+  <section>
+    <h2 id="kado">Amplop Digital</h2>
+    <p class="sub">Doa restu Anda sudah menjadi hadiah terindah. Bila berkenan berbagi tanda kasih, dapat melalui:</p>
+    <div id="gifts-container"></div>
+  </section>
+
+  <section>
+    <h2 id="rv">RSVP</h2>
+    <div class="rsvp">
+      <label>Nama<input type="text" id="rn" placeholder="Masukkan nama Anda" maxlength="40"></label>
+      <label>Konfirmasi kehadiran<select id="rs"><option value="">Pilih konfirmasi kehadiran</option><option>Hadir</option><option>Tidak Hadir</option><option>Masih Ragu</option></select></label>
+      <label>Jumlah tamu<select id="rj"><option value="">Pilih jumlah tamu</option><option>1 orang</option><option>2 orang</option><option>3 orang</option><option>4 orang</option><option>5 orang</option></select></label>
+      <label>Ucapan<textarea id="ru" rows="3" maxlength="200"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="button" id="kirim" style="justify-content:center">Kirim</button>
+    </div>
+    <div id="ucapan" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <h2 id="ft-couple"></h2>
+  <p style="opacity:.8;margin:0">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+</footer>
+
+<nav class="nav" aria-label="Navigasi undangan"><button type="button" data-t="mp">Mempelai</button><button type="button" data-t="ac">Acara</button><button type="button" data-t="gal">Galeri</button><button type="button" data-t="kado">Kado</button><button type="button" data-t="rv">RSVP</button></nav>
+<button class="mus" id="musik" type="button" aria-pressed="false" aria-label="Musik latar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6Z"/></svg></button>
+<audio id="bgm" loop></audio>
+
+<script>
+/* =====================================================================
+   PUSAT KONFIGURASI DATA KLIEN (EDIT HANYA BAGIAN INI UNTUK KLIEN BARU)
+   ===================================================================== */
+const CONFIG = {
+  // 1. Metadata & Tanggal Utama
+  title: "Ucok & Butet — The Wedding Of",
+  coupleNickname: "Ucok & Butet",
+  weddingDateDisplay: "Minggu, 18 April 2027",
+  countdownTargetISO: "2027-04-18T08:00:00+07:00",
+  googleCalendarUrl: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Ucok+%26+Butet&dates=20270418T010000Z/20270418T070000Z&location=Gedung+Serbaguna+Ungaran",
+
+  // 2. Foto Sampul & Musik
+  coverPhoto: "foto/iann.jpg",
+  // Isi audioUrl dengan path MP3 klien (misal: "musik/lagu.mp3"). 
+  // Jika dikosongkan (""), sistem otomatis memutar musik gamelan bawaan.
+  audioUrl: "",
+
+  // 3. Data Mempelai Pria
+  groom: {
+    nickname: "Ucok",
+    fullName: "Ucok Siregar",
+    parents: "Putra pertama dari Bapak Harianto Siregar & Ibu Maya Lubis",
+    photo: "foto/iann.jpg",
+    instagram: "https://www.instagram.com/"
+  },
+
+  // 4. Data Mempelai Wanita
+  bride: {
+    nickname: "Butet",
+    fullName: "Butet Simanjuntak",
+    parents: "Putri kedua dari Bapak Binsar Simanjuntak & Ibu Rosa Nainggolan",
+    photo: "foto/iann.jpg",
+    instagram: "https://www.instagram.com/"
+  },
+
+  // 5. Rangkaian Acara (Bisa ditambah/dikurangi)
+  events: [
+    {
+      title: "Akad Nikah",
+      date: "Minggu, 18 April 2027",
+      time: "Pukul 08.00 WIB – Selesai",
+      venue: "Gedung Serbaguna Ungaran, Jl. Diponegoro No. 12, Ungaran, Kab. Semarang",
+      mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ungaran+Kabupaten+Semarang"
+    },
+    {
+      title: "Resepsi",
+      date: "Minggu, 18 April 2027",
+      time: "Pukul 11.00 – 14.00 WIB",
+      venue: "Gedung Serbaguna Ungaran, Jl. Diponegoro No. 12, Ungaran, Kab. Semarang",
+      mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ungaran+Kabupaten+Semarang"
+    }
+  ],
+
+  // 6. Kisah Cinta (Love Story)
+  loveStories: [
+    {
+      title: "Perkenalan",
+      photo: "foto/iann.jpg",
+      story: "Kami dipertemukan lewat teman, lalu saling mengenal lewat obrolan sederhana yang terasa hangat. Dari situ tumbuh keyakinan bahwa kami ingin saling menjaga."
+    },
+    {
+      title: "Lamaran",
+      photo: "foto/iann.jpg",
+      story: "Dengan restu kedua keluarga, kami mengikat janji dalam acara lamaran yang sederhana namun penuh doa dan kebahagiaan."
+    },
+    {
+      title: "Pernikahan",
+      photo: "foto/iann.jpg",
+      story: "Kini kami memantapkan langkah dalam ikatan suci pernikahan, untuk berjalan berdampingan dalam suka dan duka."
+    }
+  ],
+
+  // 7. Galeri Foto (Masukkan daftar path foto)
+  gallery: [
+    "foto/iann.jpg",
+    "foto/iann.jpg",
+    "foto/iann.jpg",
+    "foto/iann.jpg",
+    "foto/iann.jpg",
+    "foto/iann.jpg"
+  ],
+
+  // 8. Amplop Digital & Alamat Kado
+  digitalGifts: [
+    {
+      type: "bank",
+      provider: "Bank BCA",
+      number: "1234567890",
+      displayNumber: "1234 5678 90",
+      holder: "a.n. Ucok Siregar",
+      buttonLabel: "Salin nomor"
+    },
+    {
+      type: "bank",
+      provider: "Bank Mandiri",
+      number: "9876543210",
+      displayNumber: "9876 5432 10",
+      holder: "a.n. Butet Simanjuntak",
+      buttonLabel: "Salin nomor"
+    },
+    {
+      type: "address",
+      provider: "Kirim kado",
+      number: "Jl. Diponegoro No. 12, Ungaran, Kab. Semarang",
+      displayNumber: "Jl. Diponegoro No. 12, Ungaran, Kab. Semarang",
+      holder: "Penerima: Butet Simanjuntak",
+      buttonLabel: "Salin alamat"
+    }
+  ],
+
+  // 9. Ucapan Bawaan
+  initialWishes: [
+    { name: "Dewi", status: "Hadir", message: "Selamat menempuh hidup baru, semoga samawa!" },
+    { name: "Bagas", status: "Hadir", message: "Barakallah, semoga lancar sampai hari H." }
+  ]
+};
+
+/* =====================================================================
+   ENGINE RENDER & INTERAKSI (TIDAK PERLU DIUBAH PER KLIEN)
+   ===================================================================== */
+(function(){
+  const $ = (id) => document.getElementById(id);
+
+  function setPhoto(el, src) {
+    if (!el || !src) return;
+    const im = new Image();
+    im.onload = () => {
+      el.style.backgroundImage = `url("${src}")`;
+      el.classList.add('has');
+    };
+    im.src = src;
+  }
+
+  // 1. Render Data Dasar & Mempelai
+  document.title = CONFIG.title;
+  $('cv-couple').textContent = CONFIG.coupleNickname;
+  $('ft-couple').textContent = CONFIG.coupleNickname;
+  $('cv-date').textContent = CONFIG.weddingDateDisplay;
+  $('std-date').textContent = CONFIG.weddingDateDisplay;
+  $('btn-cal').href = CONFIG.googleCalendarUrl;
+  setPhoto($('ph-cover'), CONFIG.coverPhoto);
+
+  $('groom-nick').textContent = CONFIG.groom.nickname;
+  $('groom-full').textContent = CONFIG.groom.fullName;
+  $('groom-parents').textContent = CONFIG.groom.parents;
+  $('groom-ig').href = CONFIG.groom.instagram;
+  setPhoto($('ph-groom'), CONFIG.groom.photo);
+
+  $('bride-nick').textContent = CONFIG.bride.nickname;
+  $('bride-full').textContent = CONFIG.bride.fullName;
+  $('bride-parents').textContent = CONFIG.bride.parents;
+  $('bride-ig').href = CONFIG.bride.instagram;
+  setPhoto($('ph-bride'), CONFIG.bride.photo);
+
+  // 2. Baca Parameter Nama Tamu dari URL (?to=Nama+Tamu)
+  const urlTamu = new URLSearchParams(window.location.search).get('to');
+  if (urlTamu && urlTamu.trim() !== "") {
+    $('tamu').textContent = urlTamu.trim();
+    $('rn').value = urlTamu.trim();
+  }
+
+  // 3. Render Acara
+  const eventsContainer = $('events-container');
+  CONFIG.events.forEach(ev => {
+    const div = document.createElement('div');
+    div.className = 'ev';
+    div.innerHTML = `
+      <h3></h3><p class="d"></p><p class="t"></p>
+      <p>Bertempat di:<br><span class="v"></span></p>
+      <a class="btn" target="_blank" rel="noopener">Google Maps</a>
+    `;
+    div.querySelector('h3').textContent = ev.title;
+    div.querySelector('.d').textContent = ev.date;
+    div.querySelector('.t').textContent = ev.time;
+    div.querySelector('.v').textContent = ev.venue;
+    div.querySelector('a').href = ev.mapsUrl;
+    eventsContainer.appendChild(div);
+  });
+
+  // 4. Render Love Story
+  const storiesContainer = $('stories-container');
+  CONFIG.loveStories.forEach(st => {
+    const ph = document.createElement('div');
+    ph.className = 'ph';
+    setPhoto(ph, st.photo);
+
+    const h3 = document.createElement('h3');
+    h3.textContent = st.title;
+
+    const p = document.createElement('p');
+    p.textContent = st.story;
+
+    storiesContainer.append(ph, h3, p);
+  });
+
+  // 5. Render Galeri
+  const gt = $('gtrack');
+  CONFIG.gallery.forEach(src => {
+    const item = document.createElement('div');
+    item.className = 'ph gi';
+    setPhoto(item, src);
+    gt.appendChild(item);
+  });
+
+  // 6. Render Amplop Digital
+  const giftsContainer = $('gifts-container');
+  CONFIG.digitalGifts.forEach(g => {
+    const card = document.createElement('div');
+    card.className = g.type === 'address' ? 'bank g' : 'bank';
+    card.innerHTML = `
+      <small></small>
+      <div class="${g.type === 'address' ? 'addr' : 'no'}"></div>
+      <div class="hld"></div>
+      <button class="btn cp" type="button"></button>
+    `;
+    if (g.type === 'address') card.querySelector('.addr').style.marginTop = '.3rem';
+    card.querySelector('small').textContent = g.provider;
+    card.querySelector('div:nth-child(2)').textContent = g.displayNumber;
+    card.querySelector('.hld').textContent = g.holder;
+    const btn = card.querySelector('.cp');
+    btn.textContent = g.buttonLabel;
+    btn.dataset.n = g.number;
+    giftsContainer.appendChild(card);
+  });
+
+  // 7. Render Ucapan Bawaan
+  function renderWish(name, status, message, prepend = false) {
+    const w = document.createElement('div');
+    w.className = 'w';
+    const b = document.createElement('b');
+    const sm = document.createElement('small');
+    const p = document.createElement('p');
+    b.textContent = name;
+    sm.textContent = status;
+    p.textContent = message;
+    w.append(b, sm, p);
+    const list = $('ucapan');
+    prepend ? list.insertBefore(w, list.firstChild) : list.appendChild(w);
+  }
+  CONFIG.initialWishes.forEach(w => renderWish(w.name, w.status, w.message, false));
+
+  // 8. Tombol Buka Undangan
+  $('buka').addEventListener('click', () => {
+    startMusic();
+    $('cover').classList.add('out');
+    document.body.classList.remove('lock');
+    window.scrollTo(0, 0);
+    setTimeout(() => { $('cover').style.display = 'none'; }, 1700);
+  });
+
+  // 9. Animasi Kelopak & Scroll Reveal
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) {
+    for (let i = 0; i < 14; i++) {
+      const p = document.createElement('i');
+      const w = 6 + Math.random() * 8;
+      p.className = 'pt';
+      p.style.left = Math.random() * 100 + '%';
+      p.style.width = w + 'px';
+      p.style.height = w * 1.4 + 'px';
+      p.style.opacity = .35 + Math.random() * .4;
+      p.style.animationDuration = (9 + Math.random() * 9) + 's';
+      p.style.animationDelay = (-Math.random() * 14) + 's';
+      $('cover').appendChild(p);
+    }
+  }
+
+  if ('IntersectionObserver' in window && !reduce) {
+    const io = new IntersectionObserver((es) => {
+      es.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: .1 });
+    document.querySelectorAll('main section > *').forEach(el => {
+      el.classList.add('rv');
+      io.observe(el);
+    });
+  }
+
+  // 10. Navigasi Bawah & Galeri Slider
+  document.querySelectorAll('.nav button').forEach(b => {
+    b.addEventListener('click', () => {
+      const e = $(b.dataset.t);
+      if (e) e.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
+  const gis = [].slice.call(gt.children);
+  function onC() {
+    const c = gt.scrollLeft + gt.clientWidth / 2;
+    let best = 0, bd = 1e9;
+    gis.forEach((g, i) => {
+      const d = Math.abs(g.offsetLeft + g.offsetWidth / 2 - c);
+      if (d < bd) { bd = d; best = i; }
+    });
+    gis.forEach((g, i) => g.classList.toggle('on', i === best));
+  }
+  gt.addEventListener('scroll', onC, { passive: true });
+  onC();
+  $('gp').addEventListener('click', () => gt.scrollBy({ left: -gt.clientWidth * .8, behavior: 'smooth' }));
+  $('gn').addEventListener('click', () => gt.scrollBy({ left: gt.clientWidth * .8, behavior: 'smooth' }));
+
+  // 11. Salin Rekening / Alamat
+  document.querySelectorAll('.cp').forEach(b => {
+    const t = b.textContent;
+    b.addEventListener('click', () => {
+      const ok = () => { b.textContent = 'Tersalin'; setTimeout(() => { b.textContent = t; }, 1800); };
+      try { navigator.clipboard.writeText(b.dataset.n).then(ok, () => { b.textContent = b.dataset.n; }); }
+      catch (e) { b.textContent = b.dataset.n; }
+    });
+  });
+
+  // 12. Musik (MP3 Custom atau Sintesis Gamelan Slendro)
+  let AC, mg, tm, nx, stp = 0, mo = false;
+  const mel = [5, 4, 2, 4, 5, 7, 5, 4, 2, 0, 2, 4, 5, 4, 2, 0];
+  const bgm = $('bgm');
+  if (CONFIG.audioUrl) bgm.src = CONFIG.audioUrl;
+
+  function fq(k) { return 293.66 * Math.pow(2, k / 5); }
+  function nt(f, t, v, d) {
+    const o = AC.createOscillator(), q = AC.createOscillator(), e = AC.createGain(), r = AC.createGain();
+    o.frequency.value = f; q.frequency.value = f * 2.76; r.gain.value = .25;
+    o.connect(e); q.connect(r); r.connect(e); e.connect(mg);
+    e.gain.setValueAtTime(.0001, t);
+    e.gain.exponentialRampToValueAtTime(v, t + .01);
+    e.gain.exponentialRampToValueAtTime(.0001, t + d);
+    o.start(t); q.start(t); o.stop(t + d + .1); q.stop(t + d + .1);
+  }
+  function sched() {
+    while (nx < AC.currentTime + .6) {
+      const i = stp % 16;
+      nt(fq(mel[i]), nx, .12, 1.8);
+      if (i % 2 === 0) nt(fq(mel[i] - 5), nx, .07, 2.4);
+      if (i === 0) nt(73.4, nx, .16, 5.5);
+      if (Math.random() < .25) nt(fq(mel[i] + 5), nx + .27, .05, 1.2);
+      stp++; nx += .55;
+    }
+  }
+  function setM(on) { mo = on; $('musik').setAttribute('aria-pressed', on ? 'true' : 'false'); }
+  function startMusic() {
+    if (mo) return;
+    if (CONFIG.audioUrl) {
+      bgm.play().then(() => setM(true)).catch(() => {});
+      return;
+    }
+    try {
+      if (!AC) {
+        AC = new (window.AudioContext || window.webkitAudioContext)();
+        mg = AC.createGain(); mg.gain.value = .55; mg.connect(AC.destination);
+      }
+      AC.resume(); nx = AC.currentTime + .1; tm = setInterval(sched, 200); setM(true);
+    } catch (e) {}
+  }
+  function stopMusic() {
+    if (CONFIG.audioUrl) { bgm.pause(); setM(false); return; }
+    clearInterval(tm); if (AC) AC.suspend(); setM(false);
+  }
+  $('musik').addEventListener('click', () => mo ? stopMusic() : startMusic());
+
+  // 13. Countdown Timer
+  const target = new Date(CONFIG.countdownTargetISO).getTime();
+  const z = (n) => n < 10 ? '0' + n : '' + n;
+  function tick() {
+    const s = Math.floor(Math.max(0, target - Date.now()) / 1000);
+    $('d').textContent = z(Math.floor(s / 86400));
+    $('h').textContent = z(Math.floor(s % 86400 / 3600));
+    $('m').textContent = z(Math.floor(s % 3600 / 60));
+    $('s').textContent = z(s % 60);
+  }
+  tick();
+  setInterval(tick, 1000);
+  setInterval(() => {
+    const se = $('s');
+    se.classList.remove('pop');
+    void se.offsetWidth;
+    se.classList.add('pop');
+  }, 1000);
+
+  // 14. Submit RSVP & Ucapan
+  $('kirim').addEventListener('click', () => {
+    const n = $('rn').value.trim(), s = $('rs').value, j = $('rj').value, u = $('ru').value.trim();
+    if (!n || !s) {
+      $('err').textContent = 'Isi nama dan pilih konfirmasi kehadiran.';
+      return;
+    }
+    $('err').textContent = '';
+    const statusLabel = s + (j && s === 'Hadir' ? ' · ' + j : '');
+    renderWish(n, statusLabel, u || 'Selamat menempuh hidup baru!', true);
+    $('rn').value = ''; $('ru').value = ''; $('rs').value = ''; $('rj').value = '';
+  });
+})();
+</script>
+</body>
+</html>
